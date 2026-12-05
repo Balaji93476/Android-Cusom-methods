@@ -1,4 +1,4 @@
-import type { WalnutBaseContext } from './walnut';
+import type { WalnutBaseContext, WalnutWebContext } from './walnut';
 import { randomInt } from 'node:crypto';
 
 /** @walnut_method
@@ -7,6 +7,7 @@ import { randomInt } from 'node:crypto';
  * actionType: custom_generate_random_string
  * context: shared
  * needsLocator: false
+ * modules: node:crypto
  * category: Data Processing
  */
 export async function generateRandomString(ctx: WalnutBaseContext) {
