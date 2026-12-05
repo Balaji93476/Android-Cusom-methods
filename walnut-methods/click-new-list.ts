@@ -9,6 +9,6 @@ import type { WalnutAndroidContext } from './walnut';
  * category: Navigation
  */
 export async function clickNewList(ctx: WalnutAndroidContext) {
-  await ctx.clickByText('New list');
+  await ctx.click();
   ctx.log('Clicked the New list control');
 }
