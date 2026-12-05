@@ -5,7 +5,7 @@ import type { WalnutAndroidContext } from './walnut';
  * description: Click the New list control in Microsoft To Do
  * actionType: custom_click_new_list
  * context: android
- * needsLocator: false
+ * needsLocator: true
  * category: Navigation
  */
 export async function clickNewList(ctx: WalnutAndroidContext) {
